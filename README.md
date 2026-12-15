@@ -1,6 +1,6 @@
 # OpDash
 
-**Review requests from your AI agents and run scripts from your Ubuntu desktop.**
+**Review privileged scripts, answer AI agents’ questions and run local tools from your Ubuntu desktop.**
 
 An agent working on a remote machine needs your input. Another has prepared a
 script to check disk space on your laptop. With OpDash, you can answer the
@@ -20,7 +20,7 @@ on your laptop. You can also keep using your local scripts offline.
 
 | Tab | What you can do |
 | --- | --- |
-| **Agent inbox** | Answer a question, confirm a manual task, or review a script approval. Check the workspace and target account before you act. |
+| **Agent inbox** | Review a privileged script and approve or reject one run. You can also answer questions, confirm manual tasks and complete sign-ins. |
 | **Scripts** | Review Bash scripts sent by agents, keep reusable tools, and check previous runs. Received scripts wait for you to run them. |
 | **Dashboard** | See the latest dated activity for each workspace, follow a task to its evidence, or jump back to the request that needs your attention. |
 
@@ -102,10 +102,22 @@ For [scripts sent by agents](https://github.com/Saline-Solutions/OpDash/blob/v1.
 OpDash downloads new submissions automatically by default. They run on your
 workstation as your desktop user only when you choose to run them.
 
-For [privileged script approvals](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#native-desktop-edition),
-install the separate sudo-inbox 0.2.0 backend on the machine where the
-approval is requested. You can use questions, manual tasks and local scripts
-without that backend.
+## What does one approval authorize?
+
+In **Agent inbox**, check the target computer and read the full script before
+you confirm in Terminal. **One approval covers one run of the entire script.**
+Every command in it can run as root. If you want to decide on each command
+separately, ask the agent to submit a separate request for each one.
+
+The [standard sudo-inbox 0.2.0 backend](https://github.com/dominikamann/sudo-inbox/blob/v0.2.0/sudo-inbox)
+ignores cached sudo credentials for each run and leaves no new password
+cache for later commands. If the target computer requires a password, expect
+a fresh prompt each time. Passwordless sudo rules still apply. A custom
+decision helper can handle authentication differently.
+
+[Set up privileged approvals](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#native-desktop-edition)
+on the computer where the script will run. Questions, manual tasks and local
+scripts work without this backend.
 
 ## Updates and help
 
