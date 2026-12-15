@@ -12,6 +12,10 @@ on your laptop. You can also keep using your local scripts offline.
 [Connect an agent](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#connect-an-agent) ·
 [Release notes](RELEASE.md)
 
+![Agent inbox with two pending requests to preview a homepage and generate an installation guide](screenshots/agent-inbox.png)
+
+*OpDash 1.0.0 for GNOME. All screenshots use fictional workspaces and sample data.*
+
 ## Three ways to use OpDash
 
 | Tab | What you can do |
@@ -23,6 +27,20 @@ on your laptop. You can also keep using your local scripts offline.
 The dashboard shows snapshots from the sources you select. Check the timestamp
 and source status before relying on a record. Agents must submit requests or
 register work for it to appear.
+
+<details>
+<summary>View Scripts · Review a disk space check sent by an agent</summary>
+
+![Scripts showing the selected disk space check, its source workspace and the Review and run button](screenshots/scripts.png)
+
+</details>
+
+<details>
+<summary>View Dashboard · See what needs attention across workspaces</summary>
+
+![Dashboard with one pending request each for Docs and Website and the latest activity in both workspaces](screenshots/dashboard.png)
+
+</details>
 
 ## Install on Ubuntu 24.04 LTS with GNOME
 
