@@ -1,0 +1,10 @@
+#!/bin/sh
+data=${XDG_DATA_HOME:-"$HOME/.local/share"}
+case "$data" in /*) ;; *) data="$HOME/.local/share" ;; esac
+app="$data/opdash/app"
+# A failed first upgrade can leave new launchers beside the earlier payload.
+if [ ! -f "$app/gnome_inbox.py" ]; then
+    app="$data/operator-inbox"
+    export SUDO_INBOX_WORKSPACE="${SUDO_INBOX_WORKSPACE:-$HOME}"
+fi
+exec /usr/bin/python3 "$app/gnome_inbox.py" "$@"

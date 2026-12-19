@@ -1,0 +1,7 @@
+#!/bin/sh
+data=${XDG_DATA_HOME:-"$HOME/.local/share"}
+case "$data" in /*) ;; *) data="$HOME/.local/share" ;; esac
+app="$data/opdash/app"
+# A failed first upgrade can leave new launchers beside the earlier payload.
+[ -f "$app/opdash_agent.py" ] || app="$data/operator-inbox"
+exec /usr/bin/python3 "$app/opdash_agent.py" "$@"

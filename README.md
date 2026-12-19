@@ -10,7 +10,9 @@ on your laptop. You can also keep using your local scripts offline.
 [Download v1.0.0](https://github.com/Saline-Solutions/OpDash/releases/tag/v1.0.0) ·
 [Installation guide](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#install-opdash-100) ·
 [Connect an agent](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#connect-an-agent) ·
-[Release notes](RELEASE.md)
+[Release notes](RELEASE.md) ·
+[Source code](src/) ·
+[Contribute](CONTRIBUTING.md)
 
 ![Agent inbox with two pending requests to preview a homepage and generate an installation guide](screenshots/agent-inbox.png)
 
@@ -46,8 +48,9 @@ register work for it to appear.
 
 1. Open the [v1.0.0 release](https://github.com/Saline-Solutions/OpDash/releases/tag/v1.0.0).
    Under **Assets**, download `opdash-1.0.0.tar.gz` and `opdash-latest.json`
-   into an empty folder. The **Source code** downloads contain only the
-   distribution documents. The app and its source are in the installer archive.
+   into an empty folder. The installer archive includes the application source.
+   GitHub’s automatic **Source code** downloads for the original v1.0.0 tag
+   contain only the release documents.
 2. Check the [requirements and verification steps](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#install-opdash-100).
    Compare the archive’s SHA-256 with the manifest and [release notes](RELEASE.md).
    Stop if they differ.
@@ -129,5 +132,11 @@ checks at startup. OpDash asks before installing an update.
 - [Dashboard sources and privacy](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#dashboard)
 - [Backups, recovery and removal](https://github.com/Saline-Solutions/OpDash/blob/v1.0.0/README.md#backup-repair-and-removal)
 - [Compatibility and testing limits](RELEASE.md#compatibility-and-licensing)
+
+## Contributing
+
+Browse the [GNOME application source](src/) or start with the
+[contributor guide](CONTRIBUTING.md) to run OpDash from a checkout,
+build a package or propose a change.
 
 OpDash is distributed under the [Apache License 2.0](LICENSE).
